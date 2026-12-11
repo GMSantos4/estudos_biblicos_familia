@@ -20,6 +20,13 @@
 - Que o Senhor nos santifique.
 
 ## **(v11-19) O ceticismo do profeta velho**
+- Mas o tema da pregação é "a derrocada do profeta", então pŕecisamos avançar.
+- Como que de contraste à firmesa do homem de Deus, a Bíblia, agora, nos apresenta um profeta velho.
+- Por mais que talvez seja apenas uma questão de tradução, é impossível deixar passar despercebido a diferença entre os termos "profeta velho" e "velho profeta".
+- Enquanto "velho profeta" parece significar alguém que foi um eminente profeta no passado e hoje, apesar de não ter tanto vigor, ainda é um homem de Deus, o termo "profeta velho" parece transmitir a ideia de alguém que não acredita mais naquilo que pregava.
+- E, se foi proposital ou não, o "profeta velho" parece sim alguém que já não crê mais naquilo que profetizava.
+- Este homem, no versículo 18, chega a mentir usando o nome do Senhor.
+- Diante de um relato como esse
 - ressaltar a diferença entre um velho profeta (alguem que permanece fiel) e um profeta velho (alguém que é tão cético quanto as coisas de DEus que ousa mentir em nome do próprio Deus)
 - ressaltar a importância da vigilância, pois por mais que o profeta velho tenha mentido, a falta da vigilância do homem de DEus foi o motivo de sua morte
 
