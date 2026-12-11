@@ -56,5 +56,7 @@
   > ³² São como crianças que ficam sentadas na praça e gritam umas às outras: "Nós tocamos flauta, mas vocês não dançaram; cantamos um lamento, mas vocês não choraram".
   > Lucas 7:31,32 | NVI
 
-- ressaltar que diante de tudo isso (sinais de Deus fendendo o altar e derramando a cinza e Deus penalizando o homem de DEus por tê-lo desobedecido), mesmo assim, Jeroboão continua em sua incredulidade.
-- Voltar esta meditação ao ouvinte questionando qual a nossa resposta diante disso tudo? Seguiremos como Jeroboão ou faremos diferente?
+- O ceticismo e a indiferença diante dos "inputs" divinos é uma característica dos incrédulos.
+- Não importa como um homem começa, mas sim, como ele termina.
+- Qual é sua resposta diante disso tudo? Indiferença?
+- Que Deus converta nossos corações e nos traga de volta para Ele todos os dias.
