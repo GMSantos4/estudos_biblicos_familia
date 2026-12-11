@@ -52,9 +52,9 @@
 - Jeroboão teve sua mão ressequida e curada. Ele viu o homem de Deus morrer por ter desobedecido. E mesmo assim, Jeroboão continuou em seu mau caminho.
 - É como disse Lucas em seu evangelho (Lucas 7:31-32):
 
-> ³¹ — A que posso, pois, comparar os homens desta geração? — prosseguiu Jesus. — Com que se parecem?
-> ³² São como crianças que ficam sentadas na praça e gritam umas às outras: "Nós tocamos flauta, mas vocês não dançaram; cantamos um lamento, mas vocês não choraram".
-> Lucas 7:31,32 | NVI
+  > ³¹ — A que posso, pois, comparar os homens desta geração? — prosseguiu Jesus. — Com que se parecem?
+  > ³² São como crianças que ficam sentadas na praça e gritam umas às outras: "Nós tocamos flauta, mas vocês não dançaram; cantamos um lamento, mas vocês não choraram".
+  > Lucas 7:31,32 | NVI
 
 - ressaltar que diante de tudo isso (sinais de Deus fendendo o altar e derramando a cinza e Deus penalizando o homem de DEus por tê-lo desobedecido), mesmo assim, Jeroboão continua em sua incredulidade.
 - Voltar esta meditação ao ouvinte questionando qual a nossa resposta diante disso tudo? Seguiremos como Jeroboão ou faremos diferente?
