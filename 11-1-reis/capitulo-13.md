@@ -4,3 +4,8 @@
 - A Jeroboão é dito, como dito a Davi e Salomão, que se ele permanecesse seguindo fielmente aos caminhos do Senhor, Este seria com ele e lhe edificaria uma casa estável.
 - Porém, de forma bem mais rápida, Jeroborão abandona o Senhor e literalmente ordena a Israel que adore a outros deuses com fins de manter seu reino.
 - Para mais detalhes, veja, novamente, 1º Reis 12, a partir do versículo 25. Lá Jeroboão impede que o povo vá a Jerusalém adorar pois concluiu que se o povo fosse a Jerusalém, Judá poderia se fortificar e unificar novamente Israel sob seu comando.
+- Com esse pretexto, Jeroboão fez dois bezerros de ouro e creditou a eles o livramento do povo do Egito (1º Reis 12:28).
+- Além disso, Jeroboão também fez diversos santuários em lugares altos, constituiu sacerdotes a pessoas que não eram da tribo de Levi, instituiu festas diferentes das instituídas pelo Senhor e adorou a outros deuses (1º Reis 12:31-33).
+- Em meio a todos este contexto, Deus chama um profeta para repreender Jeroboão.
+- A este profeta, Deus dá instruções muito específicas.
+- É na história deste profeta que meditaremos hoje.
