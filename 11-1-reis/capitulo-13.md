@@ -7,11 +7,17 @@
 - Com esse pretexto, Jeroboão fez dois bezerros de ouro e creditou a eles o livramento do povo do Egito (1º Reis 12:28).
 - Além disso, Jeroboão também fez diversos santuários em lugares altos, constituiu sacerdotes a pessoas que não eram da tribo de Levi, instituiu festas diferentes das instituídas pelo Senhor e adorou a outros deuses (1º Reis 12:31-33).
 - Em meio a todos este contexto, Deus chama um profeta para repreender Jeroboão.
-- A este profeta, Deus dá instruções muito específicas.
-- É na história deste profeta que meditaremos hoje.
+- A este profeta, Deus dá instruções muito específicas. É na história deste profeta que meditaremos hoje.
+- Mais especificamente, veremos as características da derrocada do homem de Deus.
+- A intenção de saber disso é que não nos tornemos como esse profeta em seus últimos estágios.
 
 ## **(v1-10) A firmeza do homem de Deus**
-- exaltar a firmeza do profeta em seguir fielmente a ordem do Senhor
+- Este homem, vindo de Judá, anuncia a maldade de Jeroboão, que tão rapidamente se desviou dos caminhos do Senhor.
+- Como toda profecia vinda de Deus, o profeta anuncia que a prova de que sua profecia era verdadeira seria o altar se fender e sua cinza ser derramada. Fato este que acontece no versículo 5.
+- Jeroboão, como todo homem cheio de si que confia em sua própria força, ordena que o homem de Deus seja preso e imediatamante sua mão sofre algum tipo de praga e se seca.
+- Seria muito bom se a história terminasse por aqui. O homem de Deus teria entregue a mensagem que o Senhor ordenara e os sinais que validam a profecia teriam se cumprido.
+- Diante do que foi lido até aqui, nossa resposta tem de ser uma súplica ao Senhor que nos guarde de vivermos pelo nosso próprio julgamento, mas que Ele nos dê a sabedoria do alto para discernir o bem do mal.
+- Que o Senhor nos santifique.
 
 ## **(v11-19) O ceticismo do profeta velho**
 - ressaltar a diferença entre um velho profeta (alguem que permanece fiel) e um profeta velho (alguém que é tão cético quanto as coisas de DEus que ousa mentir em nome do próprio Deus)
