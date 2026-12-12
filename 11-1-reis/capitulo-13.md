@@ -65,3 +65,7 @@
 
   >¹⁵ Josias também derrubou o altar que estava em Betel e o lugar alto que Jeroboão, filho de Nebate, havia construído para levar Israel a pecar. Destruiu o lugar alto, reduziu a pó o seu altar e queimou o poste da deusa Aserá. ¹⁶ Quando Josias olhou ao seu redor, viu as sepulturas que estavam ali no monte; mandou tirar delas os ossos e os queimou sobre o altar. E assim ele profanou o altar, segundo a palavra do Senhor proclamada pelo homem de Deus que havia predito estas coisas. ¹⁷ Então o rei perguntou: — Que monumento é este que estou vendo? Os homens da cidade responderam: — É a sepultura do homem de Deus que veio de Judá e proclamou estas coisas que o senhor acaba de fazer contra o altar de Betel. ¹⁸ Josias disse: — Deixem-no estar; ninguém mexa nos ossos dele. Assim, deixaram estar os seus ossos com os ossos do profeta que tinha vindo de Samaria. ¹⁹ Josias também tirou todos os santuários dos lugares altos que havia nas cidades de Samaria e que os reis de Israel tinham feito para provocarem o Senhor à ira; e fez com esses santuários o mesmo que havia feito em Betel. ²⁰ E também matou todos os sacerdotes dos lugares altos que havia ali, sobre os altares, e queimou ossos humanos sobre eles. Depois voltou para Jerusalém.
   > 2 Reis 23:15-20 | NAA
+
+- Josias não profanou o túmulo do homem de Deus.
+- Acreditamos que nossa salvação é baseada nos méritos de Cristo, não em nosso estado final.
+- Diante disso, não se espante se você encontrar esse homem de Deus no Reino de Deus.
