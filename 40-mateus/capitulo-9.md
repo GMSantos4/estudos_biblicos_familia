@@ -26,8 +26,28 @@
 - Esconda-se debaixo das asas de Cristo, lá é onde há verdadeiro refúgio diante da Ira Santa de Deus contra o pecado.
 
 2. **(v4) Jesus tem poder para ler nossos pensamento**
-- asas
+- Pensando como um mestre da Lei daquele tempo, você não pode ser indiferente às palavras de Cristo.
+- Ou você se rende e concorda que Ele é Deus ou você o acuso de blasfemia e o apedreja.
+- No versículo 4, fica claro que os mestres da Lei já tinha tomado suas decisões e Jesus sabia disso.
+- Jesus consegue ler nossos pensamentos e Ele enxerga nosso pecado, mesmo os que não resultam em ação física.
+- Jesus enxerga nossa incredulidade. Como humanos caídos, precisamos do Espírito Santo para ter um coração crente em Cristo.
+- Jesus também morreu pelos seus pecados de pensamento.
+- Peça a Deus que domine seu pensamento te dando mais fé nEle e pensamentos puros.
+- Veja o que Paulo diz em Filipenses 4:8:
+
+> ⁸ Finalmente, irmãos, pensem em tudo o que for verdadeiro, tudo o que for digno de respeito, tudo o que for justo, tudo o que for puro, tudo o que for amável, tudo o que for de boa fama, em tudo o que houver alguma virtude ou algo de louvor.
+> Filipenses 4:8 | NVI
+
+- Busque a Deus de todo coração e tenha uma mente voltada para aquilo que O glorifica.
+- Que o pressuposto de nossos pensamentos seja a fé em Cristo. E que esta fé ramifique por todas as áreas de nossa mente nos tornando mais santos.
 
 3. **(v5-7) Jesus tem poder para curar nosso corpo e salvar nossa alma do inferno**
-- asas
+- Jesus encerra está cena deixando um pergunta impossível de responder aos descrentes:
+    - Se Cristo é apenas um homem que blasfema contra Deus se fazendo igual a Deus, como Ele consegue fazer estes sinais maravilhosos?
+- De maneira racional até mesmo para os mestres da Leu, talvez a conclusão mais óbvia fosse que Cristo estava falando a verdade quando afirmava ser o Filho de Deus.
+- As complicações dessa aceitação seriam todas no sentido do rompimento com o sistema religiosos da época.
+- Deixando toda a burocracia de lado, o fato é que Cristo tem poder para perdoar pecados porque Ele mesmo é o Deus que se fez homem e veio pagar nossa dívida diante de Deus.
+- Graças a Deus por seus sinais maravilhosos, porque a lembrança destes sinais fortifica a nossa fé.
+- Creia em Cristo e viva como um servo dEle.
+- Que Deus nos abençõe e fortifique nossa fé.
 
