@@ -23,7 +23,7 @@
 - Nós somos salvos porque o preço de nosso pecado é pago por Jesus na cruz. Somos justificados pela fé nEle.
 - Aqueles que não creem nEle, deverão pagar seus próprios pecados no inferno.
 - O sofrimento do inferno é eterno, porque ninguém é capaz de pagar o preço do seu pecado diante de Deus. Apenas Cristo é o sacrifício suficiente para pagar pelo preço de nossos pecados.
-- Esconda-se debaixo das asas de Cristo, lá é onde há verdadeiro refúgio diante da Ira Santa de Deus.
+- Esconda-se debaixo das asas de Cristo, lá é onde há verdadeiro refúgio diante da Ira Santa de Deus contra o pecado.
 
 2. **(v4) Jesus tem poder para ler nossos pensamento**
 - asas
