@@ -51,3 +51,26 @@
 - Creia em Cristo e viva como um servo dEle.
 - Que Deus nos abençõe e fortifique nossa fé.
 
+# Versículo 9 ao 13, as etapas do chamado de Jesus
+- Na última pregação, vimos Jesus perdoando o pecado de um paralítico e curando-o de sua doença na frente de todos.
+- Hoje veremos outro breve texto do livro de Mateus e tiraremos algumas conclusões deste trecho para o nosso crescimento espiritual.
+- Mas, antes de continuarmos, me diga, você já pensou em escrever a historia de alguém? Talvez você tenha um amigo que hoje é famoso e escrever o seu ponto de vista deste amigo pode te gerar algum dinheiro.
+- Imagine que você em seus ensinos primários, você foi amigo da Zendaya, do Endrick, da Maísa ou até mesmo da Aline Barros. Como não deve ser engraçado para você comparar suas relações com aquela pessoa na infância com quem aquela pessoa se tornou hoje?
+- A decisão de o que escrever e como escrever é algo importantíssimo, pois você precisa escrever de uma forma que deixe claro que você conheceu aquela pessoa, mas não escrever de forma tão emocional que deixe o texto apenas interessante para você, devido a todo o contexto emocional do seu relacionamento com aquela celebridade.
+- Este foi exatamente o desafio que o Apóstolo Mateus enfrentou enquanto escrevia o seu evangelho.
+- Chegado o momento em que foi encontrado por Cristo, Mateus precisara decidir como descrever este momento.
+- O apóstolo decidi, então, como um bom servo do Senhor, focar apenas em seu Mestre tratando a si mesmo como mais uma personagem de segundo plano em toda a história terrena de salvação que nosso Senhor estava escrevendo.
+- A abordagem do apóstolo nos ajuda a entender as etapas do chamado de Jesus.
+
+1. O chamado em si
+- O que você responderia se Jesus descesse agora dos céus e te chamasse para uma obra específica entre um povo que você não conhece?
+- Ele complementaria dizendo que sustentaria a você e sua família durante todos os dias de sua vida e que bastasse que você apenas confiasse nEle.
+- Acho que, assim como o Apóstolo, você se levantaria e o seguiria.
+- Mas e se toda em toda sua caminhada cristã, você nunca recebesse uma visita sobrenatural nem mesmo de uma anjo te chamando para algo especial, o que você faria?
+
+2. As situações impactantes
+- asasas
+
+3. Os ensinamentos
+- asasas
+
