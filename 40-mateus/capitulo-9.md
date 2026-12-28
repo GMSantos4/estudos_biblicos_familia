@@ -52,38 +52,42 @@
 - Que Deus nos abençõe e fortifique nossa fé.
 
 # Versículo 9 ao 13, as etapas do chamado de Jesus
+*Colossenses 3:18-25, Deuteronômio 8:3, Êxodo 34:28,29, 2 Coríntios 4:3-6*
+
 - Na última pregação, vimos Jesus perdoando o pecado de um paralítico e curando-o de sua doença na frente de todos.
 - Hoje veremos outro breve texto do livro de Mateus e tiraremos algumas conclusões deste trecho para o nosso crescimento espiritual.
 - Mas, antes de continuarmos, me diga, você já pensou em escrever a historia de alguém? Talvez você tenha um amigo que hoje é famoso e escrever o seu ponto de vista deste amigo pode te gerar algum dinheiro.
-- Imagine que você em seus ensinos primários, você foi amigo da Zendaya, do Endrick, da Maísa ou até mesmo da Aline Barros. Como não deve ser engraçado para você comparar suas relações com aquela pessoa na infância com quem aquela pessoa se tornou hoje?
+- Imagine que, em seus ensinos primários, você foi amigo da Zendaya, do Endrick, da Maísa ou até mesmo da Aline Barros. Como não deve ser engraçado para você comparar suas relações com aquela pessoa na infância com quem aquela pessoa se tornou hoje?
 - A decisão de o que escrever e como escrever é algo importantíssimo, pois você precisa escrever de uma forma que deixe claro que você conheceu aquela pessoa, mas não escrever de forma tão emocional que deixe o texto apenas interessante para você, devido a todo o contexto emocional do seu relacionamento com aquela celebridade.
 - Este foi exatamente o desafio que o Apóstolo Mateus enfrentou enquanto escrevia o seu evangelho.
 - Chegado o momento em que foi encontrado por Cristo, Mateus precisara decidir como descrever este momento.
-- O apóstolo decidi, então, como um bom servo do Senhor, focar apenas em seu Mestre tratando a si mesmo como mais uma personagem de segundo plano em toda a história terrena de salvação que nosso Senhor estava escrevendo.
-- A abordagem do apóstolo nos ajuda a entender as etapas do chamado de Jesus.
+- O apóstolo decidiu, então, como um bom servo do Senhor, focar apenas em seu Mestre tratando a si mesmo como mais uma personagem de segundo plano em toda a história terrena de salvação que nosso Senhor estava escrevendo.
+- A abordagem do apóstolo nos ajuda a entender **as etapas do chamado de Jesus**.
 
 1. **(v9) O chamado em si**
 - O que você responderia se Jesus descesse agora dos céus e te chamasse para uma obra específica entre um povo que você não conhece?
 - Ele complementaria dizendo que sustentaria a você e sua família durante todos os dias de sua vida e que bastasse que você apenas confiasse nEle.
 - Acho que, assim como o Apóstolo, você se levantaria e o seguiria.
-- Mas e se em toda sua caminhada cristã, você nunca recebesse uma visita sobrenatural nem mesmo de um anjo te chamando para algo especial, o que você faria?
+- Mas e se em toda sua caminhada cristã, você nunca recebesse uma visita sobrenatural, nem mesmo de um anjo te chamando para algo especial, o que você faria?
 - O chamado do Senhor pode ser de forma sobrenatural para alguns e de forma ordinária para outros.
-- O que nos cabe é, enquanto não recebemos nenhuma orientação clara de Deus, é seguirmos as orientações já deixadas em Sua Palavra para nossa santificação.
+- O que nos cabe, enquanto não recebemos nenhuma orientação clara de Deus, é seguirmos as orientações já deixadas em Sua Palavra para nossa santificação.
 - É importante ressaltar que, até mesmo aqueles que são chamados de forma sobrenatural não são dispensados de cumprir os mandamentos do Senhor deixados em Sua Palavra.
 - A primeira etapa do chamado do Senhor Jesus é o chamado em si. Nós devemos estar preparados para o chamado do Senhor.
 - Aqui vão alguns conselhos práticos para você estar preparado para o chamado do Senhor:
     - Aos casados ou aspirantes ao matrimônio, os seguintes textos são mandatórios: Efésios 5:21-33, Colossenses 3:18-19.
     - Aos filhos e pais: Colossenses 3:20-21.
     - A todos que trabalham: Colossenses 3:22-25
+- *Ler Colossenses 3:18-25*
 - O nosso chamado universal como crentes é obedecer a Palavra de Deus.
 
 2. **(v10) As situações impactantes**
 - Imagine que você acabou de responder positivamente ao chamado de Cristo e no ato seguinte está assentado a mesa com bandidos, prostitutas, ladrões entre outros.
-- Este foi o caso do Apóstolo Mateus. Talvez, mesmo ele sendo um publicano, este contato com gentios pudesse de alguma maneira escandalizá-lo.
-- Da mesma forma, o Senhor Jesus poderá nos levar a nos relacionarmos com pessoas que inicialmente podem nos escandalizar.
+- Este foi o caso do Apóstolo Mateus. Talvez, mesmo ele sendo um publicano, este contato com gentios pudesse de alguma maneira ter escandalizado-o.
+- Da mesma forma, o Senhor Jesus poderá nos levar a relacionarmos com pessoas que inicialmente podem nos escandalizar.
 - O objetivo deste tipo de situação impactante é sempre a salvação dos descrentes.
 - Isto nos revela que a segunda etapa do chamado de Jesus nos exige um amor pelo evangelho e pelos perdidos.
 - David Wilkerson foi um pastor norte americano do século XX que foi conhecido por seu trabalho com a recuperação de jovens ligados as gangues de Nova Iorque e dependência química.
+- Ele era definitivamente conhecido como um homem de oração e pregação fervorosa.
 - A história conta que, após acompanhar notícias sobre jovens de gangues envolvidos com violência em Nova Iorque, Wilkerson se mudou de Indiana para Nova Iorque.
 - Em uma de suas pregações mais famosas, [A Call to Anguish](https://www.youtube.com/watch?v=NPPmpGFF5jE), David, pregando sobre Neemias e a restauração dos muros de Jerusalém, diz que quando Deus decide restaurar um povo em ruínas, Ele batiza uma pessoa de oração em angustia, compartilhando com ela a Sua própria dor pelo estado espiritual e moral daquele povo.
 - Deus levou David a Nova Iorque em um dos períodos mais violentos daquela cidade para compartilhar com ele sua dor e tristeza pelo estado daquela cidade.
@@ -112,6 +116,6 @@
 
 - Há um mistério na contemplação de Deus e seus propósitos. De alguma forma essa contemplação nos alimenta mais do que o próprio pão ou água.
 - No texto de Deuteronômio, vemos o Senhor Deus literalmente dizendo que o homem viverá pela Palavra que emana da boca do Senhor.
-- No texto de Êxodo, vemos que Moisés foi alimentado pelo simples fato de estar na presença de Deus e esta presença deixa uma marca física nele, que o seu rosto brilhante.
+- No texto de Êxodo, vemos que Moisés foi alimentado pelo simples fato de estar na presença de Deus e esta presença deixa uma marca física nele, que é o seu rosto brilhante.
 - Em em Coríntios, o Apóstolo Paulo faz um paralelo com o "Haja luz" de Gênesis e o entendimento do Evangelho. E observe o jogo de palavras: iluminação do conhecimento de Deus na face de Cristo.
 - O entendimento dos propósitos do Senhor e a contemplação de Deus são alimento para a alma do crente. 
